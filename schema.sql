@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS state (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  version INTEGER NOT NULL,
+  json TEXT NOT NULL
+);

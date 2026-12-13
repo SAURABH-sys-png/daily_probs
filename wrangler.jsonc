@@ -1,0 +1,11 @@
+{
+  "name": "icpc-coach-bot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "vars": { "CF_HANDLE": "realincor" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "icpc-coach", "database_id": "8cc8bdae-16e3-4ba9-8070-af3330902c0c" }
+  ],
+  "observability": { "enabled": true }
+}
